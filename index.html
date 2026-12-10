@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aashita Shyam</title>
+<meta name="description" content="Aashita Shyam, M.Tech (Research) student at IIT Bombay. Research on privacy and deanonymization in cryptocurrency P2P networks and lattice-based post-quantum cryptography.">
+<meta name="author" content="Aashita Shyam">
+<link rel="canonical" href="https://aashitashyam.github.io/">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Aashita Shyam",
+  "url": "https://aashitashyam.github.io/",
+  "affiliation": {"@type": "CollegeOrUniversity", "name": "Indian Institute of Technology Bombay"},
+  "alumniOf": {"@type": "CollegeOrUniversity", "name": "National Institute of Technology Tiruchirappalli"},
+  "sameAs": ["https://github.com/aashitashyam", "https://in.linkedin.com/in/aashita-shyam"]
+}
+</script>
+<style>
+  :root { color-scheme: light dark; --bg: light-dark(#ffffff, #151515); --ink: light-dark(#222222, #e6e6e6);
+          --muted: light-dark(#666666, #a0a0a0); --link: light-dark(#1a4fa0, #8ab4f8); --rule: light-dark(#e5e5e5, #333333); }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 18px/1.65 "Source Serif 4", Georgia, "Times New Roman", serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 56px 22px 72px; }
+  a { color: var(--link); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  h1 { font-size: 34px; font-weight: 600; margin: 0 0 4px; line-height: 1.2; }
+  .where { color: var(--muted); margin: 0 0 22px; }
+  .contact { margin: 0 0 36px; }
+  h2 { font-size: 21px; font-weight: 600; margin: 40px 0 10px; padding-bottom: 4px; border-bottom: 1px solid var(--rule); }
+  p { margin: 0 0 14px; }
+  ul { padding-left: 20px; margin: 0 0 14px; }
+  li { margin-bottom: 10px; }
+  footer { margin-top: 56px; color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Aashita Shyam</h1>
+<p class="where">M.Tech (Research) student, Communication Engineering<br>Indian Institute of Technology Bombay</p>
+<p class="contact">
+  <a href="https://github.com/aashitashyam">GitHub</a> &middot;
+  <a href="https://in.linkedin.com/in/aashita-shyam">LinkedIn</a>
+  <!-- add email here, e.g.  &middot; <a href="mailto:you@iitb.ac.in">Email</a>  -->
+</p>
+
+<p>I am an M.Tech (Research) student in Communication Engineering at IIT Bombay, working in the CPCS group with Prof. Virendra Singh. My thesis work is mentored by Dr. Vishwas Patil.</p>
+
+<p>My thesis studies deanonymization and tracking in cryptocurrency peer-to-peer networks. Transaction relay in Bitcoin-like networks leaks information through propagation timing and network topology, and an adversary with enough vantage points can often link a transaction to the IP address of its originating node. I am interested in quantifying this leakage under realistic adversary models (spy nodes, supernode eavesdroppers, topology inference) and in evaluating how well relay-level defences such as Dandelion++ hold up against them.</p>
+
+<p>In parallel, I work on the cryptanalysis of lattice-based post-quantum schemes built on LWE, Ring-LWE and Module-LWE, with a focus on the concrete security of proposed parameter sets against lattice-reduction attacks.</p>
+
+<p>More broadly, my interests lie at the intersection of communication networks and security. I also have a strong interest in network firewalls and in the security of networked embedded systems, and have hands-on experience with both.</p>
+
+<p>Before IIT Bombay, I completed my B.Tech in Electronics and Communication Engineering at NIT Trichy, where I was also an NCC cadet and spent much of my free time designing for student clubs.</p>
+
+<h2>Projects</h2>
+<ul>
+  <li><a href="https://github.com/aashitashyam/p2p-deanon-sim">p2p-deanon-sim</a>: a simulator for source-identification attacks on Bitcoin-like P2P networks. It models Bitcoin Core's diffusion relay (with asymmetric inbound/outbound trickle delays) and Dandelion++ on an 8-outbound overlay, and evaluates first-spy and supernode first-timestamp estimators against both. With 10% of peers adversarial, the first-spy estimator identifies the source in about 33% of trials under diffusion and about 12% under Dandelion++.</li>
+  <li><a href="https://github.com/aashitashyam/bitcoin-address-clustering">bitcoin-address-clustering</a>: entity clustering of Bitcoin addresses using the common-input-ownership heuristic and a conservative change-address heuristic that abstains on conflicting signals. Clusters are maintained with union-find, CoinJoin-style transactions are excluded from input merging, and every merge is logged with its justifying transaction for auditability.</li>
+  <li><a href="https://github.com/aashitashyam/bitcoin-p2p-crawler">bitcoin-p2p-crawler</a>: an asynchronous measurement crawler that implements the Bitcoin wire protocol, including BIP 155 <code>addrv2</code>. It records protocol versions, user agents, service flags, chain height, latency and <code>addr</code> responses across the reachable network. It is strictly passive: it never requests or relays transactions.</li>
+</ul>
+
+<h2>Earlier work</h2>
+<ul>
+  <li><b>GST-based photonic crystal structures for logical applications</b>. B.Tech project, NIT Trichy, 2025, with Aditya Kushagra, advised by Dr. G. Thavasi Raja. We designed reconfigurable 2D photonic crystal devices using the phase-change material Ge<sub>2</sub>Sb<sub>2</sub>Te<sub>5</sub>: 1&times;1 and 2&times;2 optical switches, a ring-resonator 2&times;1 multiplexer and a 4&times;2 encoder at 1550 nm, all simulated in RSoft FullWAVE (FDTD). The 1&times;1 switch reached 99.8% transmission with 0.0086 dB insertion loss in the amorphous state. The GST multiplexer and encoder improved transmission efficiency over designs based on nonlinear dielectric and GaAs rods.</li>
+  <li><b>Spoof-resistant fingerprint authentication</b>. BioHack3D, CSAW'24 India (C3iHub, IIT Kanpur), with Ganishk D. <i>First place.</i> We built a ResNet-101 classifier with adversarial training on synthetic samples from a Wasserstein GAN with gradient penalty, using triplet loss to tighten the embedding.</li>
+  <li><b>CAD file forensics</b>. CSAW Hack3D 2024 (NYU), with Ganishk D. <i>Third place.</i> We forensically analysed a set of 3D CAD (STEP) models for embedded clues to reconstruct a data-theft scenario.</li>
+  <li><b>Autonomous drone</b>. e-Yantra Robotics Competition (IIT Bombay), Luminosity Drone theme. <i>Top 10 teams.</i></li>
+</ul>
+
+<h2>Education</h2>
+<ul>
+  <li>M.Tech (Research), Communication Engineering, IIT Bombay, 2025 – present</li>
+  <li>B.Tech, Electronics and Communication Engineering, NIT Tiruchirappalli, 2021 – 2025</li>
+</ul>
+
+<footer>Last updated December 2026.</footer>
+</main>
+</body>
+</html>
